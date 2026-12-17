@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXT LEVEL COMPUTER EDUCATION — Learn. Create. Grow.</title>
+  <meta name="description" content="NEXT LEVEL COMPUTER EDUCATION in Shivrampur, Chitrakoot, Uttar Pradesh, India. Courses, Admission Enquiry, Student Portal, Typing Practice, and Admin Management." />
+  <meta property="og:title" content="NEXT LEVEL COMPUTER EDUCATION" />
+  <meta property="og:description" content="Computer courses in Shivrampur, Chitrakoot." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"NEXT LEVEL COMPUTER EDUCATION","slogan":"Learn. Create. Grow.","address":{"@type":"PostalAddress","addressLocality":"Shivrampur, Chitrakoot","addressRegion":"Uttar Pradesh","addressCountry":"IN"}}</script>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/documents.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body>
+  <div class="status-banner no-print">
+    <span><strong id="bannerBrand">NEXT LEVEL COMPUTER EDUCATION</strong> • <span id="bannerLocation">Shivrampur, Chitrakoot, Uttar Pradesh, India</span></span>
+    <span class="pill" id="modeBadge">Demo Mode (Local Preview)</span>
+  </div>
+
+  <header class="site-header no-print">
+    <div class="nav-wrap">
+      <a href="#home" class="brand-link" onclick="navigateTo('home'); return false;">
+        <img src="assets/images/logo.svg" alt="NEXT LEVEL COMPUTER EDUCATION Logo" class="brand-logo" />
+        <div>
+          <div class="brand-name" id="navBrandName">NEXT LEVEL COMPUTER EDUCATION</div>
+          <div class="brand-tagline" id="navTagline">Learn. Create. Grow.</div>
+        </div>
+      </a>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" onclick="toggleMobileMenu()">☰</button>
+
+      <nav class="nav-links" id="navLinks">
+        <button class="nav-btn active" data-page="home" onclick="navigateTo('home')">Home</button>
+        <button class="nav-btn" data-page="about" onclick="navigateTo('about')">About</button>
+        <button class="nav-btn" data-page="courses" onclick="navigateTo('courses')">Courses</button>
+        <button class="nav-btn" data-page="admission" onclick="navigateTo('admission')">Admission</button>
+        <button class="nav-btn" data-page="notices" onclick="navigateTo('notices')">Notices</button>
+        <button class="nav-btn" data-page="verify" onclick="navigateTo('verify')">Verify Cert</button>
+        <button class="nav-btn" data-page="results" onclick="navigateTo('results')">Results</button>
+        <button class="nav-btn" data-page="typing" onclick="navigateTo('typing')">Typing</button>
+        <button class="nav-btn" data-page="contact" onclick="navigateTo('contact')">Contact</button>
+        <a href="https://nextleveleducation.netlify.app/" target="_blank" rel="noopener noreferrer" class="nav-external">Typing Portal ↗</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle Light/Dark Mode">🌙</button>
+        <button class="btn btn-secondary btn-sm" onclick="navigateTo('student')">Student</button>
+        <button class="btn btn-primary btn-sm" onclick="navigateTo('admin')">Admin</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME VIEW -->
+    <section id="page-home" class="page-view active">
+      <div class="hero-card">
+        <div>
+          <span class="hero-kicker" id="heroBadge">Shivrampur, Chitrakoot • Practical Computer Training</span>
+          <h1 class="hero-title" id="heroTitle">Build Practical Computer & Career Skills with Confidence</h1>
+          <p class="hero-sub" id="heroSubtitle">Structured diplomas, accounting, typing, coding, and lab practice designed for students in Shivrampur, Chitrakoot, Uttar Pradesh.</p>
+          <div class="hero-cta-group">
+            <button class="btn btn-light" onclick="navigateTo('admission')">Admission Enquiry</button>
+            <button class="btn btn-outline-light" onclick="navigateTo('courses')">Explore Courses</button>
+            <a href="https://nextleveleducation.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">Open Typing Website ↗</a>
+          </div>
+        </div>
+        <div class="hero-side-card">
+          <img src="assets/images/logo.svg" alt="Next Level Emblem" />
+          <div style="font-weight:800;font-size:1.05rem;" id="heroSideTitle">NEXT LEVEL COMPUTER EDUCATION</div>
+          <div style="font-size:0.85rem;opacity:0.9;" id="heroSideTagline">Learn. Create. Grow.</div>
+          <div class="cert-badges" style="justify-content:center;margin-top:0.75rem;" id="heroCertBadges"></div>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Popular Courses</h2>
+            <p class="section-desc">Practical diplomas and skill courses — click any course to inspect details.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="navigateTo('courses')">View All Courses →</button>
+        </div>
+        <div class="grid-3" id="homePopularCourses"></div>
+      </div>
+
+      <div class="section-block">
+        <div class="grid-3">
+          <div class="card">
+            <h3 class="card-title">About Institute</h3>
+            <p id="homeAboutText" style="color:var(--muted);margin:0;"></p>
+          </div>
+          <div class="card">
+            <h3 class="card-title">Computer Lab & Learning</h3>
+            <p id="homeLabText" style="color:var(--muted);margin:0;"></p>
+          </div>
+          <div class="card">
+            <h3 class="card-title">Latest Notices</h3>
+            <div id="homeLatestNotices"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT VIEW -->
+    <section id="page-about" class="page-view">
+      <div class="card">
+        <h1 class="section-title">About NEXT LEVEL COMPUTER EDUCATION</h1>
+        <p id="aboutFullText" style="color:var(--muted);"></p>
+        <p style="font-size:0.86rem;color:var(--muted);"><strong>Location:</strong> <span id="aboutLocation">Shivrampur, Chitrakoot, Uttar Pradesh, India</span></p>
+        <div class="cert-badges" id="aboutCertBadges"></div>
+      </div>
+    </section>
+
+    <!-- COURSES VIEW -->
+    <section id="page-courses" class="page-view">
+      <div class="section-head">
+        <div>
+          <h1 class="section-title">Courses Offered</h1>
+          <p class="section-desc">Search by course name or code, or filter by category.</p>
+        </div>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+          <input type="search" id="courseSearchInput" placeholder="Search course (e.g. ADCA, Tally, Python)..." oninput="renderCoursesList()" style="width:240px;" />
+          <select id="courseCategoryFilter" onchange="renderCoursesList()" style="width:170px;">
+            <option value="ALL">All Categories</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid-3" id="coursesGrid"></div>
+    </section>
+
+    <!-- ADMISSION VIEW -->
+    <section id="page-admission" class="page-view">
+      <div class="card" style="max-width:840px;margin:0 auto;">
+        <h1 class="section-title">Admission / Enquiry Form</h1>
+        <p class="section-desc">Submit your enquiry. Duplicate mobile numbers for the same course are flagged automatically.</p>
+        <form id="admissionForm" class="form-grid" style="margin-top:1rem;" onsubmit="submitAdmissionEnquiry(event)">
+          <div class="form-group">
+            <label for="admName">Student Name *</label>
+            <input id="admName" required placeholder="Full Name" />
+          </div>
+          <div class="form-group">
+            <label for="admGuardian">Father's / Mother's Name *</label>
+            <input id="admGuardian" required placeholder="Parent / Guardian Name" />
+          </div>
+          <div class="form-group">
+            <label for="admDob">Date of Birth</label>
+            <input id="admDob" type="date" />
+          </div>
+          <div class="form-group">
+            <label for="admMobile">Mobile Number *</label>
+            <input id="admMobile" type="tel" required pattern="[0-9+\-\s]{10,15}" placeholder="10-digit mobile number" />
+          </div>
+          <div class="form-group">
+            <label for="admEmail">Email</label>
+            <input id="admEmail" type="email" placeholder="student@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="admCourse">Selected Course *</label>
+            <select id="admCourse" required></select>
+          </div>
+          <div class="form-group">
+            <label for="admQualification">Qualification</label>
+            <input id="admQualification" placeholder="e.g. 10th, 12th, Graduation" />
+          </div>
+          <div class="form-group">
+            <label for="admDate">Preferred Admission Date</label>
+            <input id="admDate" type="date" />
+          </div>
+          <div class="form-group full">
+            <label for="admAddress">Address *</label>
+            <input id="admAddress" required placeholder="Village / Town, Block, District, State" />
+          </div>
+          <div class="form-group full">
+            <label for="admMessage">Message / Notes</label>
+            <textarea id="admMessage" rows="2" placeholder="Batch timing preference or questions..."></textarea>
+          </div>
+          <div class="form-group full">
+            <button type="submit" class="btn btn-primary">Submit Admission Enquiry</button>
+          </div>
+        </form>
+        <div id="admissionResultBox" style="margin-top:1rem;"></div>
+      </div>
+    </section>
+
+    <!-- NOTICES VIEW -->
+    <section id="page-notices" class="page-view">
+      <h1 class="section-title">Notices & Announcements</h1>
+      <div class="grid-2" id="noticesList" style="margin-top:1rem;"></div>
+    </section>
+
+    <!-- CERTIFICATE VERIFICATION VIEW -->
+    <section id="page-verify" class="page-view">
+      <div class="card" style="max-width:720px;margin:0 auto;">
+        <h1 class="section-title">Certificate Verification</h1>
+        <p class="section-desc">Enter a Certificate Number to check status (Valid / Revoked) without exposing private student records.</p>
+        <form onsubmit="verifyCertificateAction(event)" style="display:flex;gap:0.5rem;margin-top:1rem;">
+          <input id="verifyCertInput" required placeholder="e.g. NLCE-CERT-2026-001" />
+          <button type="submit" class="btn btn-primary">Verify</button>
+        </form>
+        <div id="verifyResultBox" style="margin-top:1rem;"></div>
+      </div>
+    </section>
+
+    <!-- TYPING VIEW -->
+    <section id="page-typing" class="page-view">
+      <div class="card">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;">
+          <div>
+            <h1 class="section-title">Typing Practice Lab</h1>
+            <p class="section-desc">Practice locally or open the full typing platform in a new tab.</p>
+          </div>
+          <a href="https://nextleveleducation.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Next Level Typing Portal ↗</a>
+        </div>
+        <div style="margin-top:1rem;padding:1rem;background:var(--surface-2);border-radius:var(--radius-sm);">
+          <p id="typingPromptText" style="font-family:monospace;font-size:1rem;margin:0 0 0.75rem;">Accuracy and consistency build strong typing speed for computer exams and office work.</p>
+          <textarea id="typingInputBox" rows="3" placeholder="Start typing the text above..." oninput="measureTyping()"></textarea>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:0.6rem;font-weight:700;">
+            <span>WPM: <span id="typingWpm">0</span></span>
+            <span>Accuracy: <span id="typingAcc">100%</span></span>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="resetTypingDrill()">Reset Drill</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT VIEW -->
+    <section id="page-contact" class="page-view">
+      <div class="grid-2">
+        <div class="card">
+          <h1 class="section-title">Contact Us</h1>
+          <p id="contactAddress" style="color:var(--muted);"></p>
+          <p id="contactPhoneWrap" style="font-size:0.9rem;"></p>
+          <p id="contactEmailWrap" style="font-size:0.9rem;"></p>
+          <div id="contactSocialWrap" class="social-row"></div>
+        </div>
+        <div class="card">
+          <h2 class="card-title">Send a Message</h2>
+          <form onsubmit="submitContactForm(event)" class="form-grid">
+            <div class="form-group">
+              <label for="cntName">Your Name *</label>
+              <input id="cntName" required />
+            </div>
+            <div class="form-group">
+              <label for="cntPhone">Mobile / Email *</label>
+              <input id="cntPhone" required />
+            </div>
+            <div class="form-group full">
+              <label for="cntMsg">Message *</label>
+              <textarea id="cntMsg" rows="3" required></textarea>
+            </div>
+            <div class="form-group full">
+              <button type="submit" class="btn btn-primary">Send Enquiry</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-results" class="page-view">
+      <div class="card no-print" style="max-width:520px;margin:0 auto 1rem;">
+        <h1 class="section-title">Student Result</h1>
+        <form class="form-grid" onsubmit="checkResult(event)">
+          <div class="form-group"><label for="resEnroll">Enrollment Number</label><input id="resEnroll" required></div>
+          <div class="form-group"><label for="resDob">Date of Birth</label><input id="resDob" type="date" required></div>
+          <div class="form-group full"><button type="submit" class="btn btn-primary">View Result</button></div>
+        </form>
+      </div>
+      <div id="resultBox"></div>
+    </section>
+
+    <section id="page-privacy" class="page-view">
+      <div class="card">
+        <h1 class="section-title">Privacy Policy</h1>
+        <p>We collect the details you enter in the admission and contact forms (such as name, guardian name, date of birth, mobile number, email and address). For enrolled students we keep course, attendance, fee, result and certificate records.</p>
+        <p>This information is used to answer enquiries and manage admissions and studies. We do not sell it. It is stored with our website service providers (Netlify, and Supabase when online accounts are enabled).</p>
+        <p>Certificate verification shows only the holder's name, course, issue date and status. Results need the enrollment number and date of birth.</p>
+        <p>To correct or delete your information, contact the institute through the Contact page.</p>
+      </div>
+    </section>
+
+    <section id="page-terms" class="page-view">
+      <div class="card">
+        <h1 class="section-title">Terms and Conditions</h1>
+        <p>Submitting an enquiry does not confirm admission. Admission is confirmed by the institute.</p>
+        <p>Course fees, duration and schedules shown on this website may change; please confirm them with the institute before paying.</p>
+        <p>Students must give correct information and follow institute and lab rules. Login details must be kept private.</p>
+        <p>Altered or revoked certificates are not valid. Check any certificate on the verification page.</p>
+      </div>
+    </section>
+
+    <!-- STUDENT PORTAL VIEW -->
+    <section id="page-student" class="page-view">
+      <div class="card" style="max-width:520px;margin:0 auto 1.25rem;" id="studentLoginCard">
+        <h1 class="section-title">Student Portal Login</h1>
+        <p class="section-desc">Demo student login: Enrollment <code>NLCE-2026-101</code></p>
+        <form onsubmit="studentLoginSubmit(event)" class="form-grid" style="margin-top:0.75rem;">
+          <div class="form-group full">
+            <label for="stuEnrollInput">Enrollment Number</label>
+            <input id="stuEnrollInput" value="NLCE-2026-101" required />
+          </div>
+          <div class="form-group full">
+            <button type="submit" class="btn btn-primary">Access Student Dashboard</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="studentDashboardArea" style="display:none;">
+        <div class="card" style="margin-bottom:1rem;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;">
+            <div>
+              <h2 class="card-title" id="stuWelcomeTitle">Student Dashboard</h2>
+              <p class="section-desc" id="stuMetaText"></p>
+            </div>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;" class="no-print">
+              <button class="btn btn-secondary btn-sm" onclick="switchStudentTab('admit')">Admit Card</button>
+              <button class="btn btn-secondary btn-sm" onclick="switchStudentTab('idcard')">ID Card</button>
+              <button class="btn btn-secondary btn-sm" onclick="switchStudentTab('certificate')">Certificate</button>
+              <button class="btn btn-danger btn-sm" onclick="studentLogout()">Logout</button>
+            </div>
+          </div>
+        </div>
+        <div id="studentTabContent"></div>
+      </div>
+    </section>
+
+    <!-- ADMIN DASHBOARD VIEW -->
+    <section id="page-admin" class="page-view">
+      <div class="card" style="max-width:480px;margin:0 auto 1.25rem;" id="adminLoginCard">
+        <h1 class="section-title">Admin Dashboard Login</h1>
+        <p class="section-desc">Demo Passcode: <code>ADMIN2026</code> (Configure Supabase Auth & RBAC for production)</p>
+        <form onsubmit="adminLoginSubmit(event)" style="margin-top:0.75rem;display:flex;flex-direction:column;gap:0.75rem;">
+          <div class="form-group">
+            <label for="adminPassInput">Admin Passcode</label>
+            <input id="adminPassInput" type="password" value="ADMIN2026" required />
+          </div>
+          <button type="submit" class="btn btn-primary">Sign In to Admin</button>
+        </form>
+      </div>
+
+      <div id="adminWorkspace" style="display:none;">
+        <div class="dash-layout">
+          <aside class="sidebar no-print">
+            <div class="sidebar-group-title">Institute & Content</div>
+            <button class="side-btn active" data-atab="overview" onclick="switchAdminTab('overview')">Overview</button>
+            <button class="side-btn" data-atab="courses" onclick="switchAdminTab('courses')">Courses (Add/Edit)</button>
+            <button class="side-btn" data-atab="admissions" onclick="switchAdminTab('admissions')">Admissions & CSV</button>
+            <button class="side-btn" data-atab="notices" onclick="switchAdminTab('notices')">Notices</button>
+
+            <div class="sidebar-group-title">Documents & Cards</div>
+            <button class="side-btn" data-atab="certificate" onclick="switchAdminTab('certificate')">Certificate (MSME/ISO)</button>
+            <button class="side-btn" data-atab="admitcard" onclick="switchAdminTab('admitcard')">Admit Card</button>
+            <button class="side-btn" data-atab="idcard" onclick="switchAdminTab('idcard')">ID Card (Front/Back)</button>
+
+            <div class="sidebar-group-title">Website & Social</div>
+            <button class="side-btn" data-atab="settings" onclick="switchAdminTab('settings')">Website Settings</button>
+            <button class="side-btn" data-atab="social" onclick="switchAdminTab('social')">Social Media Links</button>
+            <button class="side-btn" onclick="adminLogout()" style="color:var(--danger);margin-top:0.5rem;">Logout</button>
+          </aside>
+
+          <div id="adminTabContent"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="footer-inner">
+      <div class="grid-3">
+        <div>
+          <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.5rem;">
+            <img src="assets/images/logo.svg" alt="Logo" style="width:38px;height:38px;background:#fff;border-radius:8px;padding:2px;" />
+            <div>
+              <div style="font-weight:800;" id="footerBrand">NEXT LEVEL COMPUTER EDUCATION</div>
+              <div style="font-size:0.8rem;opacity:0.8;" id="footerTagline">Learn. Create. Grow.</div>
+            </div>
+          </div>
+          <p style="font-size:0.85rem;opacity:0.85;" id="footerAddress">Shivrampur, Chitrakoot, Uttar Pradesh, India</p>
+        </div>
+        <div>
+          <div style="font-weight:700;margin-bottom:0.4rem;">Quick Navigation</div>
+          <div style="display:flex;flex-direction:column;gap:0.25rem;font-size:0.88rem;">
+            <a href="#courses" onclick="navigateTo('courses');return false;" style="color:#93c5fd;">Courses (18+)</a>
+            <a href="#admission" onclick="navigateTo('admission');return false;" style="color:#93c5fd;">Admission Enquiry</a>
+            <a href="#verify" onclick="navigateTo('verify');return false;" style="color:#93c5fd;">Verify Certificate</a>
+            <a href="https://nextleveleducation.netlify.app/" target="_blank" rel="noopener noreferrer" style="color:#93c5fd;">Typing Website ↗</a>
+            <a href="#privacy" onclick="navigateTo('privacy');return false;" style="color:#93c5fd;">Privacy Policy</a>
+            <a href="#terms" onclick="navigateTo('terms');return false;" style="color:#93c5fd;">Terms and Conditions</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-weight:700;margin-bottom:0.4rem;">Connect With Us</div>
+          <div id="footerSocialLinks" class="social-row"></div>
+        </div>
+      </div>
+      <hr style="border:none;border-top:1px solid rgba(255,255,255,0.12);margin:1.5rem 0 0.85rem;" />
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;font-size:0.8rem;opacity:0.8;">
+        <span>© <span id="yearSpan">2026</span> NEXT LEVEL COMPUTER EDUCATION. All rights reserved.</span>
+        <span>Built for Acode, Render & Netlify</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Course Details Modal -->
+  <div class="modal-backdrop" id="courseModal" onclick="closeModalOnBackdrop(event)">
+    <div class="modal-card" id="courseModalBody"></div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Netlify Forms detection (hidden) -->
+  <form name="admission" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input name="bot-field" /><input name="ref" /><input name="student_name" /><input name="guardian_name" /><input name="dob" /><input name="mobile" /><input name="email" /><input name="course" /><input name="qualification" /><input name="admission_date" /><input name="address" /><textarea name="message"></textarea>
+  </form>
+  <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input name="bot-field" /><input name="name" /><input name="contact" /><textarea name="message"></textarea>
+  </form>
+
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/qr.js"></script>
+  <script>
+    const state = {
+      settings: structuredClone(DEFAULT_SETTINGS),
+      courses: structuredClone(INITIAL_COURSES),
+      enquiries: [
+        { id: "ENQ-2026-001", studentName: "Aarav Verma", guardianName: "Rajesh Verma", dob: "2005-04-12", mobile: "9800000001", email: "", address: "Shivrampur, Chitrakoot, UP", courseCode: "ADCA", qualification: "12th Passed", admissionDate: "2026-12-20", message: "Morning batch", status: "Approved" }
+      ],
+      students: [
+        { id: "STU-101", enrollmentNo: "NLCE-2026-101", name: "Aarav Verma", guardianName: "Rajesh Verma", courseCode: "ADCA", courseName: "ADCA – Advanced Diploma in Computer Applications", validity: "Dec 2027", attendancePct: 92, feeTotal: 8400, feePaid: 5000 }
+      ],
+      certificates: [
+        { certNo: "NLCE-CERT-2026-001", studentName: "Aarav Verma", enrollmentNo: "NLCE-2026-101", courseName: "DCA – Diploma in Computer Applications", grade: "Grade A (84%)", issueDate: "2026-11-15", status: "Valid" }
+      ],
+      notices: [
+        { id: "NTC-1", title: "New Batch Admissions Open — Shivrampur", body: "Admissions are open for ADCA, DCA, Tally Prime with GST, Typing, and Web Designing.", important: true },
+        { id: "NTC-2", title: "Typing Practice & Lab Schedule", body: "Regular English & Hindi typing practice sessions available. Visit Next Level Typing Portal for drills.", important: false }
+      ],
+      adminLoggedIn: false,
+      activeAdminTab: "overview",
+      activeStudent: null,
+      activeStudentTab: "admit",
+      typingStartTime: null
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(APP_CONFIG.storageKey);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed.settings) state.settings = { ...structuredClone(DEFAULT_SETTINGS), ...parsed.settings, socialLinks: Array.isArray(parsed.settings.socialLinks) ? parsed.settings.socialLinks : structuredClone(DEFAULT_SETTINGS.socialLinks) };
+          if (Array.isArray(parsed.courses) && parsed.courses.length) state.courses = parsed.courses;
+          if (Array.isArray(parsed.enquiries)) state.enquiries = parsed.enquiries;
+          if (Array.isArray(parsed.students) && parsed.students.length) state.students = parsed.students;
+          if (Array.isArray(parsed.certificates) && parsed.certificates.length) state.certificates = parsed.certificates;
+          if (Array.isArray(parsed.notices) && parsed.notices.length) state.notices = parsed.notices;
+        }
+      } catch (e) {
+        console.warn("Storage fallback:", e);
+      }
+      if (localStorage.getItem("nlce_theme") === "dark") {
+        document.body.classList.add("dark");
+        document.getElementById("themeToggleBtn").textContent = "☀️";
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(APP_CONFIG.storageKey, JSON.stringify({
+          settings: state.settings,
+          courses: state.courses,
+          enquiries: state.enquiries,
+          students: state.students,
+          certificates: state.certificates,
+          notices: state.notices
+        }));
+      } catch (e) {
+        console.warn("Save failed:", e);
+      }
+    }
+
+    function toggleTheme() {
+      const isDark = document.body.classList.toggle("dark");
+      localStorage.setItem("nlce_theme", isDark ? "dark" : "light");
+      document.getElementById("themeToggleBtn").textContent = isDark ? "☀️" : "🌙";
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById("navLinks").classList.toggle("open");
+    }
+
+    function navigateTo(pageId) {
+      document.querySelectorAll(".page-view").forEach(sec => sec.classList.remove("active"));
+      const target = document.getElementById("page-" + pageId);
+      if (target) target.classList.add("active");
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.page === pageId);
+      });
+      document.getElementById("navLinks").classList.remove("open");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderCertBadgesHTML() {
+      const s = state.settings;
+      const badges = [];
+      if (s.msmeCertified) badges.push(`<span class="cert-badge-pill">✓ ${escapeHTML(s.msmeBadgeText || "MSME Registered")}</span>`);
+      if (s.isoCertified) badges.push(`<span class="cert-badge-pill">✓ ${escapeHTML(s.isoBadgeText || "ISO Certified")}</span>`);
+      return badges.join("");
+    }
+
+    function renderSocialLinksHTML() {
+      const links = (state.settings.socialLinks || []).filter(item => item.enabled && sanitizeUrl(item.url));
+      if (!links.length) return `<span style="font-size:0.82rem;opacity:0.75;">No social links enabled yet. Add in Admin → Social Media Links.</span>`;
+      return links.map(item => `<a href="${escapeHTML(sanitizeUrl(item.url))}" target="_blank" rel="noopener noreferrer" class="social-pill">${escapeHTML(item.platform)}: ${escapeHTML(item.label || item.platform)} ↗</a>`).join("");
+    }
+
+    function applyBrandingAndSettings() {
+      const s = state.settings;
+      document.getElementById("bannerBrand").textContent = s.brandName;
+      document.getElementById("bannerLocation").textContent = s.address;
+      document.getElementById("navBrandName").textContent = s.brandName;
+      document.getElementById("navTagline").textContent = s.tagline;
+      document.getElementById("heroBadge").textContent = s.heroBadge;
+      document.getElementById("heroTitle").textContent = s.heroTitle;
+      document.getElementById("heroSubtitle").textContent = s.heroSubtitle;
+      document.getElementById("heroSideTitle").textContent = s.brandName;
+      document.getElementById("heroSideTagline").textContent = s.tagline;
+      document.getElementById("heroCertBadges").innerHTML = renderCertBadgesHTML();
+      document.getElementById("aboutCertBadges").innerHTML = renderCertBadgesHTML();
+      document.getElementById("homeAboutText").textContent = s.aboutText;
+      document.getElementById("homeLabText").textContent = s.labInfo;
+      document.getElementById("aboutFullText").textContent = s.aboutText;
+      document.getElementById("aboutLocation").textContent = s.address;
+      document.getElementById("footerBrand").textContent = s.brandName;
+      document.getElementById("footerTagline").textContent = s.tagline;
+      document.getElementById("footerAddress").textContent = s.address;
+      document.getElementById("footerSocialLinks").innerHTML = renderSocialLinksHTML();
+      document.getElementById("contactSocialWrap").innerHTML = renderSocialLinksHTML();
+      document.getElementById("contactAddress").textContent = "Address: " + s.address;
+      document.getElementById("contactPhoneWrap").innerHTML = s.phone ? `<strong>Phone:</strong> ${escapeHTML(s.phone)}` : `<strong>Phone:</strong> <em>Set in Admin → Website Settings</em>`;
+      document.getElementById("contactEmailWrap").innerHTML = s.email ? `<strong>Email:</strong> ${escapeHTML(s.email)}` : `<strong>Email:</strong> <em>Set in Admin → Website Settings</em>`;
+      document.getElementById("yearSpan").textContent = new Date().getFullYear();
+    }
+
+    function renderCoursesList() {
+      const search = (document.getElementById("courseSearchInput")?.value || "").toLowerCase().trim();
+      const cat = document.getElementById("courseCategoryFilter")?.value || "ALL";
+      const categories = ["ALL", ...new Set(state.courses.map(c => c.category || "General"))];
+      const catSelect = document.getElementById("courseCategoryFilter");
+      if (catSelect && catSelect.options.length !== categories.length) {
+        catSelect.innerHTML = categories.map(c => `<option value="${escapeHTML(c)}">${c === "ALL" ? "All Categories" : escapeHTML(c)}</option>`).join("");
+        catSelect.value = cat;
+      }
+
+      const filtered = state.courses.filter(c => {
+        const matchCat = cat === "ALL" || (c.category || "General") === cat;
+        const matchText = !search || c.name.toLowerCase().includes(search) || c.code.toLowerCase().includes(search);
+        return matchCat && matchText;
+      });
+
+      const grid = document.getElementById("coursesGrid");
+      grid.innerHTML = filtered.map(c => `
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.4rem;">
+            <span class="badge badge-blue">${escapeHTML(c.code)}</span>
+            <span class="badge badge-green">${escapeHTML(c.duration)}</span>
+          </div>
+          <h3 class="card-title">${escapeHTML(c.name)}</h3>
+          <p style="color:var(--muted);font-size:0.88rem;margin:0 0 0.75rem;">${escapeHTML(c.description || "")}</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <strong>${formatINR(c.fees)}</strong>
+            <button class="btn btn-secondary btn-sm" onclick="openCourseModal('${escapeHTML(c.code)}')">Details & Syllabus</button>
+          </div>
+        </div>
+      `).join("") || `<p>No courses match your filter.</p>`;
+
+      const popular = state.courses.slice(0, 6);
+      document.getElementById("homePopularCourses").innerHTML = popular.map(c => `
+        <div class="card">
+          <span class="badge badge-blue">${escapeHTML(c.code)} • ${escapeHTML(c.duration)}</span>
+          <h3 class="card-title" style="margin-top:0.45rem;">${escapeHTML(c.name)}</h3>
+          <p style="color:var(--muted);font-size:0.86rem;">Eligibility: ${escapeHTML(c.eligibility)}</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+            <strong>${formatINR(c.fees)}</strong>
+            <button class="btn btn-primary btn-sm" onclick="openCourseModal('${escapeHTML(c.code)}')">Inspect</button>
+          </div>
+        </div>
+      `).join("");
+
+      const admSelect = document.getElementById("admCourse");
+      if (admSelect) {
+        admSelect.innerHTML = state.courses.filter(c => c.admissionOpen !== false).map(c => `<option value="${escapeHTML(c.code)}">${escapeHTML(c.name)} (${formatINR(c.fees)})</option>`).join("");
+      }
+    }
+
+    function openCourseModal(code) {
+      const c = state.courses.find(item => item.code === code);
+      if (!c) return;
+      const subs = Array.isArray(c.subjects) ? c.subjects : String(c.subjects || "").split(",").map(s => s.trim()).filter(Boolean);
+      document.getElementById("courseModalBody").innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:start;gap:1rem;">
+          <div>
+            <span class="badge badge-blue">${escapeHTML(c.code)}</span>
+            <h2 style="margin:0.4rem 0 0.2rem;">${escapeHTML(c.name)}</h2>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="closeCourseModal()">✕</button>
+        </div>
+        <p style="color:var(--muted);">${escapeHTML(c.description || "")}</p>
+        <p><strong>Duration:</strong> ${escapeHTML(c.duration)} &nbsp;|&nbsp; <strong>Eligibility:</strong> ${escapeHTML(c.eligibility)} &nbsp;|&nbsp; <strong>Fees:</strong> ${formatINR(c.fees)}</p>
+        <p><strong>Syllabus Overview:</strong> ${escapeHTML(c.syllabus || "")}</p>
+        <div><strong>Key Subjects:</strong> ${subs.map(s => `<span class="badge badge-blue" style="margin:0.2rem;">${escapeHTML(s)}</span>`).join("")}</div>
+        <div style="margin-top:1.25rem;display:flex;gap:0.6rem;">
+          <button class="btn btn-primary" onclick="closeCourseModal();navigateTo('admission');document.getElementById('admCourse').value='${escapeHTML(c.code)}';">Apply for This Course</button>
+          <button class="btn btn-secondary" onclick="closeCourseModal()">Close</button>
+        </div>
+      `;
+      document.getElementById("courseModal").classList.add("open");
+    }
+
+    function closeCourseModal() {
+      document.getElementById("courseModal").classList.remove("open");
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target.id === "courseModal") closeCourseModal();
+    }
+
+    async function sendNetlifyForm(formName, data) {
+      try {
+        const res = await fetch("/", {
+          method: "POST",
+          headers: { "Content-Type": "application/x-www-form-urlencoded" },
+          body: new URLSearchParams({ "form-name": formName, ...data }).toString()
+        });
+        return res.ok;
+      } catch (err) {
+        return false;
+      }
+    }
+
+    async function submitAdmissionEnquiry(e) {
+      e.preventDefault();
+      const form = e.target;
+      const button = form.querySelector("button[type=submit]");
+      const name = document.getElementById("admName").value.trim();
+      const guardian = document.getElementById("admGuardian").value.trim();
+      const dob = document.getElementById("admDob").value;
+      const mobile = document.getElementById("admMobile").value.trim();
+      const email = document.getElementById("admEmail").value.trim();
+      const address = document.getElementById("admAddress").value.trim();
+      const courseCode = document.getElementById("admCourse").value;
+      const qualification = document.getElementById("admQualification").value.trim();
+      const admissionDate = document.getElementById("admDate").value;
+      const message = document.getElementById("admMessage").value.trim();
+
+      const duplicate = state.enquiries.find(x => x.mobile === mobile && x.courseCode === courseCode);
+      const id = "ENQ-2026-" + String(Math.floor(100 + Math.random() * 900));
+      button.disabled = true;
+      const sent = await sendNetlifyForm("admission", { ref: id, student_name: name, guardian_name: guardian, dob, mobile, email, course: courseCode, qualification, admission_date: admissionDate, address, message });
+      button.disabled = false;
+      if (!sent) {
+        showToast("Could not send. Please check your internet and try again.");
+        return;
+      }
+      state.enquiries.unshift({ id, studentName: name, guardianName: guardian, dob, mobile, email, address, courseCode, qualification, admissionDate, message, status: "New" });
+      saveState();
+      form.reset();
+      document.getElementById("admissionResultBox").innerHTML = `
+        <div class="card" style="border-color:var(--royal);">
+          <strong>Enquiry Recorded (${escapeHTML(id)})</strong>
+          ${duplicate ? `<div class="badge badge-amber" style="margin-left:0.5rem;">Duplicate Mobile & Course Detected</div>` : `<span class="badge badge-green" style="margin-left:0.5rem;">New</span>`}
+          <p style="margin:0.4rem 0 0;font-size:0.88rem;color:var(--muted);">Your enquiry has been sent to the institute.</p>
+        </div>
+      `;
+      showToast("Admission enquiry submitted: " + id);
+    }
+
+    function renderNotices() {
+      const html = state.notices.map(n => `
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+            <h3 class="card-title">${escapeHTML(n.title)}</h3>
+            ${n.important ? `<span class="badge badge-red">Important</span>` : `<span class="badge badge-blue">Notice</span>`}
+          </div>
+          <p style="color:var(--muted);margin:0.4rem 0 0;">${escapeHTML(n.body)}</p>
+        </div>
+      `).join("");
+      document.getElementById("noticesList").innerHTML = html;
+      document.getElementById("homeLatestNotices").innerHTML = state.notices.slice(0, 2).map(n => `
+        <div style="padding:0.45rem 0;border-bottom:1px solid var(--border);">
+          <strong style="font-size:0.9rem;">${escapeHTML(n.title)}</strong>
+          <div style="font-size:0.82rem;color:var(--muted);">${escapeHTML(n.body)}</div>
+        </div>
+      `).join("");
+    }
+
+    function verifyCertificateAction(e) {
+      e.preventDefault();
+      const query = document.getElementById("verifyCertInput").value.trim().toUpperCase();
+      const found = state.certificates.find(c => c.certNo.toUpperCase() === query);
+      const box = document.getElementById("verifyResultBox");
+      if (!found) {
+        box.innerHTML = `<div class="card"><span class="badge badge-red">Not Found</span> <span style="margin-left:0.5rem;">No certificate matched <code>${escapeHTML(query)}</code>.</span></div>`;
+        return;
+      }
+      const badgeClass = found.status === "Valid" ? "badge-green" : "badge-red";
+      box.innerHTML = `
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <strong>Certificate No: ${escapeHTML(found.certNo)}</strong>
+            <span class="badge ${badgeClass}">${escapeHTML(found.status)}</span>
+          </div>
+          <p style="margin:0.5rem 0 0;font-size:0.9rem;"><strong>Holder:</strong> ${escapeHTML(found.studentName)} &nbsp;|&nbsp; <strong>Course:</strong> ${escapeHTML(found.courseName)}</p>
+          <p style="margin:0.25rem 0 0;font-size:0.85rem;color:var(--muted);">Issue Date: ${escapeHTML(found.issueDate)} • Public verification view (private contact/fee details hidden).</p>
+        </div>
+      `;
+    }
+
+    function measureTyping() {
+      const prompt = document.getElementById("typingPromptText").textContent;
+      const typed = document.getElementById("typingInputBox").value;
+      if (!state.typingStartTime && typed.length > 0) state.typingStartTime = Date.now();
+      const minutes = Math.max((Date.now() - (state.typingStartTime || Date.now())) / 60000, 0.02);
+      const words = typed.trim().split(/\s+/).filter(Boolean).length;
+      const wpm = typed.trim() ? Math.round(words / minutes) : 0;
+      let correct = 0;
+      for (let i = 0; i < typed.length; i++) {
+        if (typed[i] === prompt[i]) correct++;
+      }
+      const acc = typed.length ? Math.round((correct / typed.length) * 100) : 100;
+      document.getElementById("typingWpm").textContent = wpm;
+      document.getElementById("typingAcc").textContent = acc + "%";
+    }
+
+    function resetTypingDrill() {
+      document.getElementById("typingInputBox").value = "";
+      state.typingStartTime = null;
+      document.getElementById("typingWpm").textContent = "0";
+      document.getElementById("typingAcc").textContent = "100%";
+    }
+
+    async function submitContactForm(e) {
+      e.preventDefault();
+      const form = e.target;
+      const sent = await sendNetlifyForm("contact", {
+        name: document.getElementById("cntName").value.trim(),
+        contact: document.getElementById("cntPhone").value.trim(),
+        message: document.getElementById("cntMsg").value.trim()
+      });
+      if (sent) form.reset();
+      showToast(sent ? "Message sent." : "Could not send. Please try again.");
+    }
+
+    // Student Portal
+    function studentLoginSubmit(e) {
+      e.preventDefault();
+      const enroll = document.getElementById("stuEnrollInput").value.trim().toUpperCase();
+      const stu = state.students.find(s => s.enrollmentNo.toUpperCase() === enroll);
+      if (!stu) {
+        showToast("Enrollment number not found.");
+        return;
+      }
+      state.activeStudent = stu;
+      document.getElementById("studentLoginCard").style.display = "none";
+      document.getElementById("studentDashboardArea").style.display = "block";
+      document.getElementById("stuWelcomeTitle").textContent = "Welcome, " + stu.name;
+      document.getElementById("stuMetaText").textContent = `Enrollment: ${stu.enrollmentNo} • Course: ${stu.courseName} • Attendance: ${stu.attendancePct}% • Fees Paid: ${formatINR(stu.feePaid)} / ${formatINR(stu.feeTotal)}`;
+      switchStudentTab(state.activeStudentTab);
+    }
+
+    function studentLogout() {
+      state.activeStudent = null;
+      document.getElementById("studentDashboardArea").style.display = "none";
+      document.getElementById("studentLoginCard").style.display = "block";
+    }
+
+    function switchStudentTab(tab) {
+      state.activeStudentTab = tab;
+      const stu = state.activeStudent;
+      if (!stu) return;
+      const box = document.getElementById("studentTabContent");
+      if (tab === "admit") {
+        box.innerHTML = buildAdmitCardHTML(stu, "Final Term / Practical Assessment");
+      } else if (tab === "idcard") {
+        box.innerHTML = buildIdCardHTML(stu);
+      } else {
+        const cert = state.certificates.find(c => c.enrollmentNo === stu.enrollmentNo);
+        box.innerHTML = cert ? buildCertificateHTML(cert) : `<div class="card">No certificate has been issued yet.</div>`;
+      }
+    }
+
+    // Document Builders: Certificate (MSME & ISO), Admit Card, ID Card
+    function buildCertificateHTML(cert) {
+      const s = state.settings;
+      return `
+        <div class="no-print" style="display:flex;justify-content:flex-end;gap:0.5rem;margin-bottom:0.75rem;">
+          <button class="btn btn-primary btn-sm" onclick="window.print()">Print / Save PDF</button>
+        </div>
+        <div class="cert-sheet">
+          <div class="cert-watermark"><img src="assets/images/logo.svg" alt="" /></div>
+          <div class="cert-header">
+            <div style="display:flex;align-items:center;gap:0.85rem;">
+              <img src="assets/images/logo.svg" alt="Logo" style="width:68px;height:68px;" />
+              <div>
+                <div style="font-size:1.3rem;font-weight:900;color:#0f172a;">${escapeHTML(s.brandName)}</div>
+                <div style="font-size:0.82rem;color:#475569;">${escapeHTML(s.address)}</div>
+                <div class="cert-badges">${renderCertBadgesHTML()}</div>
+              </div>
+            </div>
+            <div style="text-align:right;font-size:0.8rem;color:#334155;">
+              <div><strong>Cert No:</strong> ${escapeHTML(cert.certNo)}</div>
+              <div><strong>Status:</strong> ${escapeHTML(cert.status)}</div>
+              <div><strong>Date:</strong> ${escapeHTML(cert.issueDate)}</div>
+            </div>
+          </div>
+
+          <div style="text-align:center;margin:1.75rem 0;">
+            <div style="font-size:1.55rem;font-weight:900;letter-spacing:0.06em;color:#1e3a8a;">${escapeHTML(s.certTitle || "CERTIFICATE OF COURSE COMPLETION")}</div>
+            <p style="margin:0.85rem 0 0.25rem;color:#334155;">${escapeHTML(s.certBodyPrefix || "This is to certify that")}</p>
+            <div style="font-size:1.85rem;font-weight:900;color:#0f172a;border-bottom:2px solid #2563eb;display:inline-block;padding:0 1.5rem 0.2rem;">${escapeHTML(cert.studentName)}</div>
+            <div style="font-size:0.85rem;color:#475569;margin-top:0.35rem;">Enrollment No: <strong>${escapeHTML(cert.enrollmentNo)}</strong></div>
+            <p style="margin:0.85rem 0 0.35rem;color:#334155;">${escapeHTML(s.certBodyMiddle || "has successfully completed")}</p>
+            <div style="font-size:1.25rem;font-weight:800;color:#1e3a8a;">${escapeHTML(cert.courseName)}</div>
+            <div style="margin-top:0.65rem;font-weight:700;color:#0f172a;">Performance / Grade: ${escapeHTML(cert.grade)}</div>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:2rem;padding-top:1rem;border-top:1px dashed #cbd5e1;">
+            <div style="font-size:0.78rem;color:#475569;max-width:55%;">
+              <div>${escapeHTML(s.msmeNumberNote || "")}</div>
+              <div>Verify online at: <strong>/verify-certificate</strong> using Cert No: <strong>${escapeHTML(cert.certNo)}</strong></div>
+            </div>
+            <div style="text-align:center;">
+              <div style="font-family:Georgia,serif;font-style:italic;font-weight:700;color:#1e3a8a;border-bottom:1px solid #0f172a;padding:0 1.25rem 0.2rem;">${escapeHTML(s.signatoryName || "Authorized Signatory")}</div>
+              <div style="font-size:0.78rem;font-weight:700;margin-top:0.2rem;">${escapeHTML(s.signatoryTitle || s.brandName)}</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function buildAdmitCardHTML(stu, examName) {
+      const s = state.settings;
+      return `
+        <div class="no-print" style="display:flex;justify-content:flex-end;gap:0.5rem;margin-bottom:0.75rem;">
+          <button class="btn btn-primary btn-sm" onclick="window.print()">Print Admit Card</button>
+        </div>
+        <div class="admit-card-sheet">
+          <div style="display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #0f172a;padding-bottom:0.75rem;">
+            <div style="display:flex;align-items:center;gap:0.75rem;">
+              <img src="assets/images/logo.svg" alt="Logo" style="width:52px;height:52px;" />
+              <div>
+                <div style="font-weight:900;font-size:1.15rem;">${escapeHTML(s.brandName)}</div>
+                <div style="font-size:0.8rem;color:#475569;">${escapeHTML(s.address)}</div>
+              </div>
+            </div>
+            <span class="badge badge-blue">EXAMINATION ADMIT CARD</span>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.65rem;margin-top:1rem;font-size:0.9rem;">
+            <div><strong>Candidate Name:</strong> ${escapeHTML(stu.name)}</div>
+            <div><strong>Enrollment No:</strong> ${escapeHTML(stu.enrollmentNo)}</div>
+            <div><strong>Guardian Name:</strong> ${escapeHTML(stu.guardianName || "-")}</div>
+            <div><strong>Course:</strong> ${escapeHTML(stu.courseName)}</div>
+            <div><strong>Examination:</strong> ${escapeHTML(examName)}</div>
+            <div><strong>Exam Centre:</strong> ${escapeHTML(s.address)}</div>
+          </div>
+          <div style="margin-top:1rem;padding:0.75rem;background:#f8fafc;border-radius:8px;font-size:0.82rem;color:#334155;">
+            <strong>Instructions:</strong> Carry this Admit Card to the computer lab 15 minutes before reporting time. Follow lab discipline and exam rules.
+          </div>
+        </div>
+      `;
+    }
+
+    function buildIdCardHTML(stu) {
+      const s = state.settings;
+      return `
+        <div class="no-print" style="display:flex;justify-content:flex-end;gap:0.5rem;margin-bottom:0.75rem;">
+          <button class="btn btn-primary btn-sm" onclick="window.print()">Print ID Card</button>
+        </div>
+        <div class="id-card-grid">
+          <div class="id-card-box">
+            <div class="id-card-top">
+              <img src="assets/images/logo.svg" alt="Logo" style="width:42px;height:42px;background:#fff;border-radius:8px;padding:2px;" />
+              <div>
+                <div style="font-weight:800;font-size:0.92rem;">${escapeHTML(s.brandName)}</div>
+                <div style="font-size:0.72rem;opacity:0.9;">STUDENT IDENTITY CARD</div>
+              </div>
+            </div>
+            <div style="padding:1rem;font-size:0.88rem;">
+              <div style="font-size:1.05rem;font-weight:800;">${escapeHTML(stu.name)}</div>
+              <div style="color:#2563eb;font-weight:700;font-size:0.82rem;">Enroll: ${escapeHTML(stu.enrollmentNo)}</div>
+              <div style="margin-top:0.4rem;"><strong>Course:</strong> ${escapeHTML(stu.courseName)}</div>
+              <div><strong>Valid Thru:</strong> ${escapeHTML(stu.validity)}</div>
+            </div>
+          </div>
+          <div class="id-card-box">
+            <div class="id-card-top">
+              <div style="font-weight:800;font-size:0.92rem;">INSTITUTE DETAILS & VERIFICATION</div>
+            </div>
+            <div style="padding:1rem;font-size:0.84rem;color:#334155;">
+              <p style="margin:0 0 0.4rem;"><strong>Address:</strong> ${escapeHTML(s.address)}</p>
+              <p style="margin:0 0 0.4rem;"><strong>Tagline:</strong> ${escapeHTML(s.tagline)}</p>
+              <p style="margin:0;">If found, please return to ${escapeHTML(s.brandName)}.</p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // Admin Panel
+    function adminLoginSubmit(e) {
+      e.preventDefault();
+      const code = document.getElementById("adminPassInput").value.trim();
+      if (code !== "ADMIN2026") {
+        showToast("Invalid demo passcode. Use ADMIN2026.");
+        return;
+      }
+      state.adminLoggedIn = true;
+      document.getElementById("adminLoginCard").style.display = "none";
+      document.getElementById("adminWorkspace").style.display = "block";
+      switchAdminTab(state.activeAdminTab);
+    }
+
+    function adminLogout() {
+      state.adminLoggedIn = false;
+      document.getElementById("adminWorkspace").style.display = "none";
+      document.getElementById("adminLoginCard").style.display = "block";
+    }
+
+    function switchAdminTab(tab) {
+      state.activeAdminTab = tab;
+      document.querySelectorAll(".side-btn").forEach(b => b.classList.toggle("active", b.dataset.atab === tab));
+      const area = document.getElementById("adminTabContent");
+
+      if (tab === "overview") {
+        area.innerHTML = `
+          <div class="grid-4">
+            <div class="card"><div style="color:var(--muted);font-size:0.82rem;">Total Courses</div><div style="font-size:1.6rem;font-weight:900;">${state.courses.length}</div></div>
+            <div class="card"><div style="color:var(--muted);font-size:0.82rem;">Admission Enquiries</div><div style="font-size:1.6rem;font-weight:900;">${state.enquiries.length}</div></div>
+            <div class="card"><div style="color:var(--muted);font-size:0.82rem;">Issued Certificates</div><div style="font-size:1.6rem;font-weight:900;">${state.certificates.length}</div></div>
+            <div class="card"><div style="color:var(--muted);font-size:0.82rem;">Active Notices</div><div style="font-size:1.6rem;font-weight:900;">${state.notices.length}</div></div>
+          </div>
+        `;
+      } else if (tab === "courses") {
+        area.innerHTML = `
+          <div class="card" style="margin-bottom:1rem;">
+            <h2 class="card-title">Add / Update Course</h2>
+            <form onsubmit="saveCourseFromAdmin(event)" class="form-grid">
+              <div class="form-group">
+                <label for="admCrsCode">Course Code *</label>
+                <input id="admCrsCode" required placeholder="e.g. PYTHON-PRO" />
+              </div>
+              <div class="form-group">
+                <label for="admCrsName">Course Name *</label>
+                <input id="admCrsName" required placeholder="e.g. Python & Data Basics" />
+              </div>
+              <div class="form-group">
+                <label for="admCrsCat">Category</label>
+                <input id="admCrsCat" value="Programming" />
+              </div>
+              <div class="form-group">
+                <label for="admCrsDur">Duration *</label>
+                <input id="admCrsDur" required placeholder="e.g. 3 Months" />
+              </div>
+              <div class="form-group">
+                <label for="admCrsElig">Eligibility *</label>
+                <input id="admCrsElig" required placeholder="e.g. 10+2 Passed" />
+              </div>
+              <div class="form-group">
+                <label for="admCrsFees">Fees (INR) *</label>
+                <input id="admCrsFees" type="number" required value="3500" />
+              </div>
+              <div class="form-group full">
+                <label for="admCrsDesc">Description</label>
+                <input id="admCrsDesc" placeholder="Short course overview" />
+              </div>
+              <div class="form-group full">
+                <button type="submit" class="btn btn-primary">Save Course</button>
+              </div>
+            </form>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Code</th><th>Course Name</th><th>Duration</th><th>Fees</th><th>Action</th></tr></thead>
+              <tbody>
+                ${state.courses.map((c, idx) => `
+                  <tr>
+                    <td><strong>${escapeHTML(c.code)}</strong></td>
+                    <td>${escapeHTML(c.name)}</td>
+                    <td>${escapeHTML(c.duration)}</td>
+                    <td>${formatINR(c.fees)}</td>
+                    <td><button class="btn btn-danger btn-sm" onclick="deleteCourseAt(${idx})">Delete</button></td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+        `;
+      } else if (tab === "admissions") {
+        area.innerHTML = `
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;">
+              <h2 class="card-title">Admission Enquiries (${state.enquiries.length})</h2>
+              <button class="btn btn-secondary btn-sm" onclick="exportEnquiriesCSV()">Export CSV</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>ID</th><th>Student</th><th>Mobile</th><th>Course</th><th>Status</th></tr></thead>
+                <tbody>
+                  ${state.enquiries.map(enq => `
+                    <tr>
+                      <td>${escapeHTML(enq.id)}</td>
+                      <td>${escapeHTML(enq.studentName)}</td>
+                      <td>${escapeHTML(enq.mobile)}</td>
+                      <td>${escapeHTML(enq.courseCode)}</td>
+                      <td><span class="badge badge-blue">${escapeHTML(enq.status)}</span></td>
+                    </tr>
+                  `).join("")}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      } else if (tab === "notices") {
+        area.innerHTML = `
+          <div class="card">
+            <h2 class="card-title">Publish New Notice</h2>
+            <form onsubmit="addNoticeFromAdmin(event)" class="form-grid">
+              <div class="form-group full"><label>Title *</label><input id="ntcTitle" required /></div>
+              <div class="form-group full"><label>Body *</label><textarea id="ntcBody" rows="2" required></textarea></div>
+              <div class="form-group"><label><input type="checkbox" id="ntcImp" style="width:auto;" /> Mark Important</label></div>
+              <div class="form-group"><button type="submit" class="btn btn-primary btn-sm">Publish Notice</button></div>
+            </form>
+          </div>
+        `;
+      } else if (tab === "certificate") {
+        const latestCert = state.certificates[0];
+        area.innerHTML = `
+          <div class="card" style="margin-bottom:1rem;">
+            <h2 class="card-title">Issue / Preview Certificate (MSME & ISO Certified)</h2>
+            <form onsubmit="issueCertificateFromAdmin(event)" class="form-grid">
+              <div class="form-group"><label>Certificate No *</label><input id="crtNo" value="NLCE-CERT-2026-002" required /></div>
+              <div class="form-group"><label>Student Name *</label><input id="crtName" value="Priya Singh" required /></div>
+              <div class="form-group"><label>Enrollment No *</label><input id="crtEnroll" value="NLCE-2026-102" required /></div>
+              <div class="form-group"><label>Course Name *</label><input id="crtCourse" value="ADCA – Advanced Diploma in Computer Applications" required /></div>
+              <div class="form-group"><label>Grade / Marks</label><input id="crtGrade" value="Grade A+ (88%)" /></div>
+              <div class="form-group"><label>Status</label><select id="crtStatus"><option>Valid</option><option>Revoked</option></select></div>
+              <div class="form-group full"><button type="submit" class="btn btn-primary btn-sm">Generate & Save Certificate</button></div>
+            </form>
+          </div>
+          <div id="adminCertPreview">${buildCertificateHTML(latestCert)}</div>
+        `;
+      } else if (tab === "admitcard") {
+        const stu = state.students[0];
+        area.innerHTML = `<div class="card">${buildAdmitCardHTML(stu, "Final Examination")}</div>`;
+      } else if (tab === "idcard") {
+        const stu = state.students[0];
+        area.innerHTML = `<div class="card">${buildIdCardHTML(stu)}</div>`;
+      } else if (tab === "settings") {
+        const s = state.settings;
+        area.innerHTML = `
+          <div class="card">
+            <h2 class="card-title">Complete Website Settings</h2>
+            <form onsubmit="saveWebsiteSettings(event)" class="form-grid">
+              <div class="form-group"><label>Brand Name</label><input id="setBrand" value="${escapeHTML(s.brandName)}" required /></div>
+              <div class="form-group"><label>Tagline</label><input id="setTagline" value="${escapeHTML(s.tagline)}" required /></div>
+              <div class="form-group"><label>Phone</label><input id="setPhone" value="${escapeHTML(s.phone)}" placeholder="Optional" /></div>
+              <div class="form-group"><label>Email</label><input id="setEmail" value="${escapeHTML(s.email)}" placeholder="Optional" /></div>
+              <div class="form-group full"><label>Address</label><input id="setAddress" value="${escapeHTML(s.address)}" required /></div>
+              <div class="form-group full"><label>Hero Title</label><input id="setHeroTitle" value="${escapeHTML(s.heroTitle)}" required /></div>
+              <div class="form-group full"><label>Hero Subtitle</label><textarea id="setHeroSub" rows="2">${escapeHTML(s.heroSubtitle)}</textarea></div>
+              <div class="form-group full"><label>About Text</label><textarea id="setAbout" rows="2">${escapeHTML(s.aboutText)}</textarea></div>
+              <div class="form-group"><label><input type="checkbox" id="setMsme" ${s.msmeCertified ? "checked" : ""} style="width:auto;" /> MSME Certified Badge</label><input id="setMsmeText" value="${escapeHTML(s.msmeBadgeText)}" /></div>
+              <div class="form-group"><label><input type="checkbox" id="setIso" ${s.isoCertified ? "checked" : ""} style="width:auto;" /> ISO Certified Badge</label><input id="setIsoText" value="${escapeHTML(s.isoBadgeText)}" /></div>
+              <div class="form-group full"><button type="submit" class="btn btn-primary">Save Website Settings</button></div>
+            </form>
+          </div>
+        `;
+      } else if (tab === "social") {
+        const rows = (state.settings.socialLinks || []).map((item, idx) => `
+          <tr>
+            <td><strong>${escapeHTML(item.platform)}</strong></td>
+            <td>${escapeHTML(item.label)}</td>
+            <td><code>${escapeHTML(item.url)}</code></td>
+            <td><input type="checkbox" ${item.enabled ? "checked" : ""} onchange="toggleSocialEnabled(${idx}, this.checked)" style="width:auto;" /></td>
+            <td><button class="btn btn-danger btn-sm" onclick="deleteSocialAt(${idx})">Remove</button></td>
+          </tr>
+        `).join("");
+        area.innerHTML = `
+          <div class="card" style="margin-bottom:1rem;">
+            <h2 class="card-title">Add Social Media Link</h2>
+            <form onsubmit="addSocialLink(event)" class="form-grid">
+              <div class="form-group">
+                <label>Platform *</label>
+                <select id="socPlatform">
+                  <option>YouTube</option><option>Instagram</option><option>WhatsApp</option>
+                  <option>Facebook</option><option>LinkedIn</option><option>Telegram</option><option>X / Twitter</option>
+                </select>
+              </div>
+              <div class="form-group"><label>Display Label *</label><input id="socLabel" required placeholder="e.g. Official Channel" /></div>
+              <div class="form-group full"><label>URL (https://...) *</label><input id="socUrl" type="url" required placeholder="https://..." /></div>
+              <div class="form-group full"><button type="submit" class="btn btn-primary btn-sm">Add Social Link</button></div>
+            </form>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Platform</th><th>Label</th><th>URL</th><th>Active</th><th>Action</th></tr></thead>
+              <tbody>${rows || `<tr><td colspan="5">No social links configured.</td></tr>`}</tbody>
+            </table>
+          </div>
+        `;
+      }
+    }
+
+    function saveCourseFromAdmin(e) {
+      e.preventDefault();
+      const code = document.getElementById("admCrsCode").value.trim().toUpperCase();
+      const name = document.getElementById("admCrsName").value.trim();
+      const category = document.getElementById("admCrsCat").value.trim() || "General";
+      const duration = document.getElementById("admCrsDur").value.trim();
+      const eligibility = document.getElementById("admCrsElig").value.trim();
+      const fees = Number(document.getElementById("admCrsFees").value) || 0;
+      const description = document.getElementById("admCrsDesc").value.trim();
+      const existingIdx = state.courses.findIndex(c => c.code === code);
+      if (!/^[A-Z0-9-]+$/.test(code)) {
+        showToast("Course code: only letters, numbers and hyphen.");
+        return;
+      }
+      const old = state.courses[existingIdx];
+      const entry = { code, name, category, duration, eligibility, fees, description, status: "Active", admissionOpen: true, syllabus: name, subjects: [category, duration] };
+      if (old) Object.assign(entry, { status: old.status, admissionOpen: old.admissionOpen, syllabus: old.syllabus, subjects: old.subjects, description: description || old.description });
+      if (existingIdx >= 0) state.courses[existingIdx] = entry;
+      else state.courses.unshift(entry);
+      saveState();
+      renderCoursesList();
+      switchAdminTab("courses");
+      showToast("Course saved: " + code);
+    }
+
+    function deleteCourseAt(idx) {
+      if (!confirm(`Delete course "${state.courses[idx].name}"?`)) return;
+      state.courses.splice(idx, 1);
+      saveState();
+      renderCoursesList();
+      switchAdminTab("courses");
+      showToast("Course removed.");
+    }
+
+    function addNoticeFromAdmin(e) {
+      e.preventDefault();
+      state.notices.unshift({
+        id: "NTC-" + Date.now(),
+        title: document.getElementById("ntcTitle").value.trim(),
+        body: document.getElementById("ntcBody").value.trim(),
+        important: document.getElementById("ntcImp").checked
+      });
+      saveState();
+      renderNotices();
+      e.target.reset();
+      showToast("Notice published.");
+    }
+
+    function issueCertificateFromAdmin(e) {
+      e.preventDefault();
+      const cert = {
+        certNo: document.getElementById("crtNo").value.trim().toUpperCase(),
+        studentName: document.getElementById("crtName").value.trim(),
+        enrollmentNo: document.getElementById("crtEnroll").value.trim().toUpperCase(),
+        courseName: document.getElementById("crtCourse").value.trim(),
+        grade: document.getElementById("crtGrade").value.trim() || "Passed",
+        issueDate: new Date().toISOString().slice(0, 10),
+        status: document.getElementById("crtStatus").value
+      };
+      if (state.certificates.some(c => c.certNo.toUpperCase() === cert.certNo)) {
+        showToast("This certificate number already exists.");
+        return;
+      }
+      state.certificates.unshift(cert);
+      saveState();
+      document.getElementById("adminCertPreview").innerHTML = buildCertificateHTML(cert);
+      showToast("Certificate generated: " + cert.certNo);
+    }
+
+    function saveWebsiteSettings(e) {
+      e.preventDefault();
+      state.settings.brandName = document.getElementById("setBrand").value.trim();
+      state.settings.tagline = document.getElementById("setTagline").value.trim();
+      state.settings.phone = document.getElementById("setPhone").value.trim();
+      state.settings.email = document.getElementById("setEmail").value.trim();
+      state.settings.address = document.getElementById("setAddress").value.trim();
+      state.settings.heroTitle = document.getElementById("setHeroTitle").value.trim();
+      state.settings.heroSubtitle = document.getElementById("setHeroSub").value.trim();
+      state.settings.aboutText = document.getElementById("setAbout").value.trim();
+      state.settings.msmeCertified = document.getElementById("setMsme").checked;
+      state.settings.msmeBadgeText = document.getElementById("setMsmeText").value.trim();
+      state.settings.isoCertified = document.getElementById("setIso").checked;
+      state.settings.isoBadgeText = document.getElementById("setIsoText").value.trim();
+      saveState();
+      applyBrandingAndSettings();
+      showToast("Website settings updated.");
+    }
+
+    function addSocialLink(e) {
+      e.preventDefault();
+      const platform = document.getElementById("socPlatform").value;
+      const label = document.getElementById("socLabel").value.trim();
+      const url = sanitizeUrl(document.getElementById("socUrl").value);
+      if (!url) {
+        showToast("Please enter a valid http/https URL.");
+        return;
+      }
+      state.settings.socialLinks.push({ id: "soc-" + Date.now(), platform, label, url, enabled: true });
+      saveState();
+      applyBrandingAndSettings();
+      switchAdminTab("social");
+      showToast("Social link added.");
+    }
+
+    function toggleSocialEnabled(idx, checked) {
+      if (state.settings.socialLinks[idx]) {
+        state.settings.socialLinks[idx].enabled = checked;
+        saveState();
+        applyBrandingAndSettings();
+      }
+    }
+
+    function deleteSocialAt(idx) {
+      if (!confirm("Remove this social link?")) return;
+      state.settings.socialLinks.splice(idx, 1);
+      saveState();
+      applyBrandingAndSettings();
+      switchAdminTab("social");
+      showToast("Social link removed.");
+    }
+
+    function exportEnquiriesCSV() {
+      const headers = ["ID", "Student", "Guardian", "Mobile", "Course", "Address", "Status"];
+      const rows = state.enquiries.map(r => [r.id, r.studentName, r.guardianName, r.mobile, r.courseCode, r.address, r.status]);
+      const csv = [headers, ...rows].map(row => row.map(v => `"${String(v ?? "").replace(/^[=+\-@\t\r]/, "'$&").replace(/"/g, '""')}"`).join(",")).join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "nlce-enquiries.csv";
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    loadState();
+    applyBrandingAndSettings();
+    renderCoursesList();
+    renderNotices();
+  </script>
+  <script src="js/extra.js"></script>
+  <script src="js/documents.js"></script>
+  <script src="js/eligibility.js"></script>
+</body>
+</html>

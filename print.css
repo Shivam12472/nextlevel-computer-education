@@ -1,0 +1,28 @@
+/* A4 Print & Certificate / Admit Card / ID Card Rules */
+@media print {
+  .status-banner,
+  .site-header,
+  .site-footer,
+  .no-print,
+  .toast-container,
+  .modal-backdrop {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .cert-sheet {
+    page-break-inside: avoid;
+    box-shadow: none !important;
+  }
+  .admit-card-sheet, .id-card-box {
+    page-break-inside: avoid;
+    box-shadow: none !important;
+  }
+}
